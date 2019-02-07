@@ -20,6 +20,7 @@ app.component.ts:
 ...
 export class AppComponent {
   ...
+  inputName = "Start typing"
   options = [
     { name: 'Mary', value: 'value1' },
     { name: 'Shelley', value: 'value2' },
@@ -34,5 +35,14 @@ export class AppComponent {
 ```
 app.component.html:
 ```html
-<lib-dnd-mat-autocomplete-generator [optionsArray]="options"></lib-dnd-mat-autocomplete-generator>
+<lib-dnd-mat-autocomplete-generator 
+[placeholder]="inputName" 
+[optionsArray]="options" 
+></lib-dnd-mat-autocomplete-generator>
+```
+Another options:
+```html
+[placeholder]="inputName" // text to show in placeholder, default "Autocomplete Placeholder"
+[optionsArray]="options" // needed, array of name's and values
+[consoleLog]="true" // default "false" | show console.log
 ```
