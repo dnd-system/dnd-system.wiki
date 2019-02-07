@@ -1,19 +1,14 @@
 install:
 ```bash
-npm install --save @dnd-system/dnd-libs
+npm install --save @dnd-system/dnd-libs@latest
 ```
 
 app.module.ts:
 ````typescript
-import { DndMatAutocompleteGeneratorComponent } from '@dnd-system/dnd-libs';
 import { DndMaterialModule } from '@dnd-system/dnd-libs';
 ...
 @NgModule({
-  declarations: [
-    ...
-    DndMatAutocompleteGeneratorComponent,
-    ...
-  ],
+
   imports: [
     ...
     DndMaterialModule,
