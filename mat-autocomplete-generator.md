@@ -1,3 +1,5 @@
+### Example: [stackblitz](https://stackblitz.com/edit/dnd-mat-autocomplete-generator-4bipbe)
+
 install:
 ```bash
 npm install --save @dnd-system/dnd-libs@latest
