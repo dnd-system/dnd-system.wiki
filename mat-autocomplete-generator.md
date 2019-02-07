@@ -5,9 +5,8 @@ npm install --save @dnd-system/dnd-libs
 
 app.module.ts:
 ````typescript
-import { DndMatAutocompleteGeneratorComponent } from 'projects/dnd-system/dnd-libs/src/lib/dnd-material/dnd-mat-autocomplete-generator/dnd-mat-autocomplete-generator.component';
-import { DndMaterialModule } from 'projects/dnd-system/dnd-libs/src/lib/dnd-material/dnd-material.module';
-
+import { DndMatAutocompleteGeneratorComponent } from '@dnd-system/dnd-libs';
+import { DndMaterialModule } from '@dnd-system/dnd-libs';
 ...
 @NgModule({
   declarations: [
