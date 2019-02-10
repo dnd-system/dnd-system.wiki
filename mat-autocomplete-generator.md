@@ -31,6 +31,10 @@ export class AppComponent {
     { name: 'Option5', value: 'value5' },
     { name: 'option6', value: 'value6' }
   ];
+
+  localFunction(selected: any) {
+    console.log(selected);
+  }
   ...
 }
 ...
@@ -40,6 +44,7 @@ app.component.html:
 <lib-dnd-mat-autocomplete-generator 
 [placeholder]="inputName" 
 [optionsArray]="options" 
+(returnedValue)="localFunction($event)"
 ></lib-dnd-mat-autocomplete-generator>
 ```
 Another options:
